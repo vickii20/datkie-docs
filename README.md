@@ -26,25 +26,11 @@ Instead of spending hours cleaning messy tables or wondering if a chatbot guesse
 
 ---
 
-## See Datkie in Action
+## Datkie Studio
 
-### Landing Page & Easy Sign-In
-Sign in quickly with email or Google.
-![Datkie Landing Page](screenshots/landing.png)
+Choose your **Business type**, upload your spreadsheet, and watch all 10 smart agents analyze your data live.
 
-<p align="center">
-  <img src="screenshots/auth_modal.png" alt="Sign in to Datkie" width="460" />
-</p>
-
-### Live Analysis Studio
-Choose your **Business type**, upload your spreadsheet, and add an optional **Focus** question.
-![Datkie Live Studio](screenshots/studio.png)
-
-### Business Report & Charts
-Review your headline KPIs, plain-English summary, visual charts, and next-step action plan — all in one workspace.
-![Datkie Summary Report](screenshots/report.png)
-
-![Datkie Charts](screenshots/charts.png)
+![Datkie Studio](screenshots/studio.png)
 
 ---
 
