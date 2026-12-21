@@ -50,7 +50,6 @@ Review your headline KPIs, plain-English summary, visual charts, and next-step a
 
 ## Explore More
 
-- **[How It Works](docs/how-it-works.md)** — Simple 4-step walkthrough of using Datkie.
 - **[Features](docs/features.md)** — Everything included in Datkie Studio.
 
 ---
