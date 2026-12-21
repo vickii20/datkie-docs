@@ -48,6 +48,23 @@ Review your headline KPIs, plain-English summary, visual charts, and next-step a
 
 ---
 
+## Meet the 10 Smart Agents
+
+| Agent | What it does |
+| :--- | :--- |
+| **Super Agent** | Understands your business goal and delivers the final summary |
+| **Coordinator Agent** | Plans the analysis steps for your dataset |
+| **Data Collection Agent** | Reads your spreadsheet and understands each column |
+| **Data Cleaning Agent** | Fixes messy rows, formatting, and duplicates |
+| **Data Analysis Agent** | Finds key totals, averages, and top segments |
+| **Pattern Detection Agent** | Spots hidden trends, unusual entries, and natural groups |
+| **Visualization Agent** | Creates clear, labeled charts |
+| **Report Generation Agent** | Writes the plain-English report |
+| **Quality Check Agent** | Double-checks numbers and accuracy |
+| **Recommendation Agent** | Suggests practical next actions |
+
+---
+
 ## Explore More
 
 - **[Features](docs/features.md)** — Everything included in Datkie Studio.
