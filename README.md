@@ -1,62 +1,50 @@
-<p align="center">
-  <img src="screenshots/logo.png" alt="Datkie Logo" width="72" />
-</p>
+# Datkie
 
-<h1 align="center">Datkie — From Raw Spreadsheets to Smart Decisions</h1>
+**Live:** [https://datkie.site](https://datkie.site)
 
-<p align="center">
-  <strong>Try Datkie Live:</strong> <a href="https://datkie.site"><strong>https://datkie.site</strong></a>
-</p>
-
-<p align="center">
-  Upload any business spreadsheet and get clean data, clear charts, accurate insights, and a practical action plan in under a minute.
-</p>
+Datkie is an **open-weight tool** built for everyone. Inside, you'll find a growing collection of practical tools designed to solve real-world problems simply and effectively.
 
 ---
 
-## What is Datkie?
+## How it works
 
-**Datkie** is a business intelligence studio made for business owners, teams, and operators who want clear answers from their spreadsheets without needing technical skills.
-
-Instead of spending hours cleaning messy tables or wondering if a chatbot guessed your numbers wrong, Datkie gives you:
-- **Clean, accurate numbers** checked directly against your spreadsheet
-- **Clear visual charts** ready to download and share
-- **Plain-English takeaways** and step-by-step recommendations
-- **Full privacy control** — delete your uploaded data anytime with one click
+1. **Create an account or sign in** at [datkie.site](https://datkie.site).
+2. Open the **Tools** workspace.
+3. Select a tool to launch its studio.
 
 ---
 
-## Datkie Studio
+## Available Tools
 
-Choose your **Business type**, upload your spreadsheet, and watch all 10 smart agents analyze your data live.
+### From raw spreadsheets to smart decisions — live
 
-![Datkie Studio](screenshots/studio.png)
+- Upload CSV, TSV, Excel, or JSON files
+- Cleans messy rows and duplicates automatically
+- Finds key totals, trends, and hidden patterns
+- Builds clear, downloadable charts
+- Writes a short plain-English action plan
+- Delete your files from the server anytime
 
----
-
-## Meet the 10 Smart Agents
-
-| Agent | What it does |
-| :--- | :--- |
-| **Super Agent** | Understands your business goal and delivers the final summary |
-| **Coordinator Agent** | Plans the analysis steps for your dataset |
-| **Data Collection Agent** | Reads your spreadsheet and understands each column |
-| **Data Cleaning Agent** | Fixes messy rows, formatting, and duplicates |
-| **Data Analysis Agent** | Finds key totals, averages, and top segments |
-| **Pattern Detection Agent** | Spots hidden trends, unusual entries, and natural groups |
-| **Visualization Agent** | Creates clear, labeled charts |
-| **Report Generation Agent** | Writes the plain-English report |
-| **Quality Check Agent** | Double-checks numbers and accuracy |
-| **Recommendation Agent** | Suggests practical next actions |
+*More open-weight tools are coming soon.*
 
 ---
 
-## Explore More
+## Privacy
 
-- **[Features](docs/features.md)** — Everything included in Datkie Studio.
+Only your signed-in account can access your files and reports. You can permanently delete your uploaded data anytime from inside the studio.
+
+- [Privacy Policy](https://datkie.site/privacy)
+- [Terms of Service](https://datkie.site/terms)
 
 ---
 
-## Custom Solutions for Your Business
+## Meet the Engineer
 
-Need personalized predictions or a custom model tailored specifically to your business? Click **Custom ML model** inside Datkie Studio or contact us at **team.datkie@gmail.com**.
+**Vignesh R** — AI engineer
+
+- [LinkedIn](https://www.linkedin.com/in/vignesh-r-64b66b2b6/)
+- [GitHub](https://github.com/vickii20?tab=repositories)
+
+---
+
+For custom solutions, contact **team.datkie@gmail.com**.
